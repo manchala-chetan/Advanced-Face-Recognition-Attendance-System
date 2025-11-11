@@ -1,0 +1,10 @@
+__pycache__
+data
+classifier.xml
+attendance.csv
+bash.exe.stackdump
+sessions
+models/shape_predictor_68_face_landmarks.dat
+dlib_download_progress.txt
+dlib_download
+face_encodings_cache.npz
